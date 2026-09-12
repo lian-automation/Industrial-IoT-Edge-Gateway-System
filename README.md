@@ -1,6 +1,6 @@
 # Industrial-IoT-Edge-Gateway-System
 
-[![CI](https://github.com/lwj15089590118/Industrial-IoT-Edge-Gateway-System/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/lwj15089590118/Industrial-IoT-Edge-Gateway-System/actions/workflows/ci.yml)
+[![CI](https://github.com/lian-automation/Industrial-IoT-Edge-Gateway-System/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/lian-automation/Industrial-IoT-Edge-Gateway-System/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-Compose-2496ED?logo=docker&logoColor=white)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
