@@ -15,7 +15,7 @@ test_api_params.py — /api/history 与 /api/alerts 数值参数校验测试
 import pytest
 
 import api_server
-from api_server import app, init_rules_db
+from api_server import app
 
 
 class _FakeResult:

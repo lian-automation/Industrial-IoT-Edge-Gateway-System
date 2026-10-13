@@ -30,7 +30,6 @@ import logging
 import math
 import random
 import threading
-import time
 
 from pymodbus.server.sync import StartTcpServer
 from pymodbus.datastore import (
